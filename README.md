@@ -1,6 +1,6 @@
 # Debbie O'Brien Casting — debbieobrien.net
 
-A static portfolio website for Debbie O'Brien Casting. It has no framework and no runtime dependencies, so any static host can serve it.
+A static portfolio website for Debbie O'Brien Casting, positioned around Debbie's standing in London theatre casting. It has no framework and no runtime dependencies, so any static host can serve it.
 
 ## Pages
 

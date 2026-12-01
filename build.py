@@ -105,7 +105,8 @@ def org_node():
         "@id": ORG_ID,
         "name": site["name"],
         "alternateName": site["short"],
-        "description": site["tagline"],
+        "description": "One of the best-known names in London theatre casting: theatre, TV & film casting and children's casting and administration.",
+        "areaServed": {"@type": "City", "name": "London"},
         "url": BASE + "/",
         "logo": {"@type": "ImageObject", "url": absolute("assets/img/logo-512.png"), "width": 512, "height": 512},
         "image": absolute("assets/img/og-image.jpg"),
@@ -120,7 +121,7 @@ def org_node():
             "addressCountry": a["country"],
         },
         "employee": [{"@id": person_id(m)} for m in team],
-        "knowsAbout": ["Theatre casting", "TV casting", "Film casting", "Children's casting", "Children's administration"],
+        "knowsAbout": ["London theatre casting", "Theatre casting", "Musical theatre casting", "TV casting", "Film casting", "Children's casting", "Children's administration"],
         "sameAs": [site["social"]["facebook"], site["social"]["twitter"]],
     }
 
@@ -144,6 +145,8 @@ def person_node(m):
         "jobTitle": m["role"],
         "worksFor": {"@id": ORG_ID},
     }
+    if m.get("lead"):
+        node["description"] = "Casting Director; one of the best-known names in London theatre casting."
     if m.get("photo"):
         node["image"] = absolute(m["photo"])
     if m.get("email"):
@@ -241,7 +244,6 @@ def header(active):
 
 def footer(extra=""):
     nav = "".join(f'<li><a href="{f if f != "index.html" else "./"}">{label}</a></li>' for f, _, label in NAV)
-    addr = "<br>".join(e(l) for l in ADDRESS_LINES)
     return f"""
 <footer class="site-footer">
   <div class="wrap">
@@ -251,7 +253,7 @@ def footer(extra=""):
           {LOGO_SVG}
           <span class="brand-name">Debbie O&rsquo;Brien<small>Casting</small></span>
         </a>
-        <p>Theatre, TV &amp; Film Casting &amp; Children&rsquo;s Casting and Administration.</p>
+        <p>London theatre, TV &amp; film casting, and children&rsquo;s casting and administration.</p>
         <div class="social">
           <a href="{e(site['social']['facebook'])}" rel="noopener" target="_blank" aria-label="Debbie O'Brien Casting on Facebook">{ICON['facebook']}</a>
           <a href="{e(site['social']['twitter'])}" rel="noopener" target="_blank" aria-label="Debbie O'Brien Casting on X (Twitter)">{ICON['x']}</a>
@@ -268,10 +270,6 @@ def footer(extra=""):
           <li><a href="mailto:{e(site['email'])}">{e(site['email'])}</a></li>
           <li><a href="tel:{e(site['phone_href'])}">{e(site['phone_display'])}</a></li>
         </ul>
-      </div>
-      <div>
-        <h2>Postal enquiries</h2>
-        <address>{addr}</address>
       </div>
     </div>
     <div class="footer-base">
@@ -366,9 +364,9 @@ def build_home():
 
     page = {
         "path": "",
-        "title": "Debbie O'Brien Casting | Theatre, TV & Film Casting Director",
+        "title": "Debbie O'Brien Casting | London Theatre, TV & Film Casting",
         "og_title": "Debbie O'Brien Casting",
-        "description": "Theatre, TV & film casting and children's casting and administration from Debbie O'Brien Casting, Hertfordshire. Credits include Starlight Express.",
+        "description": "Debbie O'Brien is one of the best-known names in London theatre casting. Theatre, TV, film and children's casting; credits include Starlight Express.",
         "graph": [
             org_node(),
             website_node(),
@@ -377,7 +375,7 @@ def build_home():
                 "@type": "WebPage",
                 "@id": canonical + "#webpage",
                 "url": canonical,
-                "name": "Debbie O'Brien Casting | Theatre, TV & Film Casting Director",
+                "name": "Debbie O'Brien Casting | London Theatre, TV & Film Casting",
                 "isPartOf": {"@id": WEBSITE_ID},
                 "about": {"@id": ORG_ID},
                 "primaryImageOfPage": {"@type": "ImageObject", "url": absolute("assets/img/og-image.jpg")},
@@ -398,9 +396,9 @@ def build_home():
 <main id="main">
   <section class="hero" aria-labelledby="hero-title">
     <div class="wrap">
-      <p class="eyebrow">Casting Director &middot; Ashwell, Hertfordshire</p>
+      <p class="eyebrow">London Theatre Casting</p>
       <h1 id="hero-title">Debbie O&rsquo;Brien<br><em>Casting</em></h1>
-      <p class="hero-lead">Casting for theatre, TV and film, with dedicated children&rsquo;s casting and administration. Explore a selection of our recent work.</p>
+      <p class="hero-lead">One of the best-known names in London theatre casting. Debbie O&rsquo;Brien and her team cast musicals, plays and live entertainment, alongside TV, film and children&rsquo;s casting.</p>
       <ul class="hero-disciplines" aria-label="What we cast">
         <li>Theatre</li><li>TV &amp; Film</li><li>Children&rsquo;s Casting</li>
       </ul>
@@ -456,8 +454,8 @@ def build_home():
       </div>
       <div>
         <p class="eyebrow">The company</p>
-        <h2 id="about-title">Casting led by Debbie O&rsquo;Brien</h2>
-        <p>Casting Director Debbie O&rsquo;Brien leads a team of casting associates, assistants and administrators from the company&rsquo;s office in Ashwell, Hertfordshire.</p>
+        <h2 id="about-title">A name London theatre knows</h2>
+        <p>Debbie O&rsquo;Brien is one of the most recognised casting directors in London theatre. She leads a team of casting associates, assistants and administrators working across theatre, TV and film, and children&rsquo;s casting.</p>
         <ul class="services">
           <li><span>01</span>Theatre Casting</li>
           <li><span>02</span>TV &amp; Film Casting</li>
@@ -596,7 +594,7 @@ def build_team():
     canonical = absolute(path)
     trail = [("Home", BASE + "/"), ("Our Team", canonical)]
     title = "Our Team | Debbie O'Brien Casting"
-    desc = "Meet the Debbie O'Brien Casting team, led by Casting Director Debbie O'Brien, with casting associates, assistants and children's administration."
+    desc = "Meet Debbie O'Brien, one of the best-known names in London theatre casting, and her team of casting associates, assistants and administrators."
     lead, rest = team[0], team[1:]
     page = {
         "path": path,
@@ -654,6 +652,7 @@ def build_team():
         <div>
           <h2>{t(lead['name'])}</h2>
           <span class="role">{e(lead['role'])}</span>
+          <p class="lead-intro">One of the best-known names in London theatre casting.</p>
           <ul class="contact-lines">
             <li><a href="tel:{e(site['phone_href'])}">T: {e(site['phone_display'])}</a></li>
             <li><a href="mailto:{e(site['email'])}">{e(site['email'])}</a></li>
@@ -677,7 +676,7 @@ def build_contact():
     canonical = absolute(path)
     trail = [("Home", BASE + "/"), ("Contact", canonical)]
     title = "Contact | Debbie O'Brien Casting"
-    desc = f"Contact Debbie O'Brien Casting: email {site['email']}, call {site['phone_display']} or write to {ADDR['street']}, {ADDR['locality']}, {ADDR['region']} {ADDR['postcode']}."
+    desc = f"Contact Debbie O'Brien Casting about theatre, TV, film and children's casting: email {site['email']} or call the office on {site['phone_display']}."
     page = {
         "path": path,
         "title": title,

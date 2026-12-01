@@ -273,6 +273,7 @@ p { margin: 0 0 1em; }
 .lead-member h2 { font-size: clamp(2.6rem, 6vw, 4.5rem); }
 .role { display: block; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--brand-hi); margin-top: 0.75rem; }
 .lead-member .contact-lines { margin-top: 2rem; }
+.lead-intro { font-family: var(--serif); font-size: clamp(1.3rem, 2.2vw, 1.7rem); line-height: 1.35; color: var(--paper); max-width: 26ch; margin: 1.5rem 0 0; }
 @media (max-width: 760px) { .lead-member { grid-template-columns: 1fr; } }
 
 .team-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr)); gap: clamp(24px, 3vw, 40px); list-style: none; margin: 0; padding: 0; }
@@ -316,7 +317,7 @@ p { margin: 0 0 1em; }
 
 /* ---------- Footer ---------- */
 .site-footer { background: #070c16; border-top: 1px solid var(--line); padding: clamp(56px, 7vw, 88px) 0 32px; font-size: 0.95rem; }
-.footer-grid { display: grid; grid-template-columns: minmax(0, 1.4fr) repeat(3, minmax(0, 1fr)); gap: 40px; }
+.footer-grid { display: grid; grid-template-columns: minmax(0, 2fr) repeat(2, minmax(0, 1fr)); gap: 40px; }
 .site-footer h2 { font-family: var(--sans); font-size: 0.72rem; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); margin-bottom: 1rem; }
 .site-footer ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
 .site-footer a { text-decoration: none; }
