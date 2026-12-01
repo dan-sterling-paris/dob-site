@@ -1,0 +1,306 @@
+{
+  "categories": {
+    "theatre": "Theatre",
+    "live": "Live & Touring",
+    "cruise": "Cruise Lines"
+  },
+  "shows": [
+    {
+      "slug": "hugh-jackman",
+      "title": "Hugh Jackman: The Man. The Music. The Show.",
+      "category": "live",
+      "note": "World Tour 2019",
+      "image": "assets/img/shows/hugh-jackman.jpg",
+      "width": 750,
+      "height": 375,
+      "featured": true,
+      "tile": "dark"
+    },
+    {
+      "slug": "fashion-freak-show",
+      "title": "Jean Paul Gaultier's Fashion Freak Show",
+      "category": "live",
+      "note": "",
+      "image": "assets/img/shows/fashion-freak-show.jpg",
+      "width": 900,
+      "height": 676,
+      "featured": true,
+      "tile": "light"
+    },
+    {
+      "slug": "starlight-express",
+      "title": "Starlight Express",
+      "category": "theatre",
+      "note": "",
+      "image": "assets/img/shows/starlight-express.jpg",
+      "width": 900,
+      "height": 900,
+      "featured": true,
+      "tile": "dark"
+    },
+    {
+      "slug": "thriller-live",
+      "title": "Thriller Live",
+      "category": "live",
+      "note": "",
+      "image": "assets/img/shows/thriller-live.jpg",
+      "width": 678,
+      "height": 399,
+      "featured": true,
+      "tile": "dark"
+    },
+    {
+      "slug": "annie",
+      "title": "Annie",
+      "category": "theatre",
+      "note": "",
+      "image": "assets/img/shows/annie.jpg",
+      "width": 300,
+      "height": 420,
+      "featured": true,
+      "tile": "dark"
+    },
+    {
+      "slug": "the-bodyguard",
+      "title": "The Bodyguard",
+      "category": "theatre",
+      "note": "",
+      "image": "assets/img/shows/the-bodyguard.jpg",
+      "width": 460,
+      "height": 260,
+      "featured": true,
+      "tile": "dark"
+    },
+    {
+      "slug": "american-idiot",
+      "title": "American Idiot",
+      "category": "theatre",
+      "note": "",
+      "image": "assets/img/shows/american-idiot.jpg",
+      "width": 223,
+      "height": 284,
+      "featured": false,
+      "tile": "light"
+    },
+    {
+      "slug": "caroline-or-change",
+      "title": "Caroline, or Change",
+      "category": "theatre",
+      "note": "Chichester Festival Theatre production",
+      "image": "assets/img/shows/caroline-or-change.jpg",
+      "width": 360,
+      "height": 600,
+      "featured": true,
+      "tile": "dark"
+    },
+    {
+      "slug": "million-dollar-quartet",
+      "title": "Million Dollar Quartet",
+      "category": "theatre",
+      "note": "",
+      "image": "assets/img/shows/million-dollar-quartet.jpg",
+      "width": 900,
+      "height": 506,
+      "featured": true,
+      "tile": "dark"
+    },
+    {
+      "slug": "peter-pan",
+      "title": "Peter Pan",
+      "category": "theatre",
+      "note": "",
+      "image": "assets/img/shows/peter-pan.jpg",
+      "width": 460,
+      "height": 375,
+      "featured": false,
+      "tile": "dark"
+    },
+    {
+      "slug": "seussical",
+      "title": "Seussical the Musical",
+      "category": "theatre",
+      "note": "Southwark Playhouse",
+      "image": "assets/img/shows/seussical.jpg",
+      "width": 900,
+      "height": 506,
+      "featured": false,
+      "tile": "dark"
+    },
+    {
+      "slug": "grandma-saves-the-day",
+      "title": "Grandma Saves the Day",
+      "category": "theatre",
+      "note": "",
+      "image": "assets/img/shows/grandma-saves-the-day.jpg",
+      "width": 866,
+      "height": 577,
+      "featured": false,
+      "tile": "dark"
+    },
+    {
+      "slug": "above-the-stag",
+      "title": "Above The Stag Theatre",
+      "category": "theatre",
+      "note": "",
+      "image": "assets/img/shows/above-the-stag.jpg",
+      "width": 250,
+      "height": 250,
+      "featured": false,
+      "tile": "light"
+    },
+    {
+      "slug": "pinocchio",
+      "title": "The Amazing Adventures of Pinocchio",
+      "category": "theatre",
+      "note": "",
+      "image": "assets/img/shows/pinocchio.jpg",
+      "width": 900,
+      "height": 436,
+      "featured": false,
+      "tile": "dark"
+    },
+    {
+      "slug": "title-of-show",
+      "title": "[title of show]",
+      "category": "theatre",
+      "note": "",
+      "image": "assets/img/shows/title-of-show.jpg",
+      "width": 610,
+      "height": 343,
+      "featured": false,
+      "tile": "light"
+    },
+    {
+      "slug": "grease",
+      "title": "Grease",
+      "category": "theatre",
+      "note": "",
+      "image": "assets/img/shows/grease.jpg",
+      "width": 900,
+      "height": 223,
+      "featured": false,
+      "tile": "dark"
+    },
+    {
+      "slug": "silk-road",
+      "title": "Silk Road",
+      "category": "theatre",
+      "note": "VAULT Festival",
+      "image": "assets/img/shows/silk-road.jpg",
+      "width": 636,
+      "height": 900,
+      "featured": false,
+      "tile": "dark"
+    },
+    {
+      "slug": "kinky-boots",
+      "title": "Kinky Boots",
+      "category": "theatre",
+      "note": "",
+      "image": "assets/img/shows/kinky-boots.jpg",
+      "width": 230,
+      "height": 355,
+      "featured": true,
+      "tile": "light"
+    },
+    {
+      "slug": "norwegian-cruise-line",
+      "title": "Norwegian Cruise Line",
+      "category": "cruise",
+      "note": "",
+      "image": "assets/img/shows/norwegian-cruise-line.jpg",
+      "width": 640,
+      "height": 480,
+      "featured": false,
+      "tile": "light"
+    },
+    {
+      "slug": "jackie",
+      "title": "Jackie the Musical",
+      "category": "theatre",
+      "note": "",
+      "image": "assets/img/shows/jackie.jpg",
+      "width": 400,
+      "height": 485,
+      "featured": false,
+      "tile": "dark"
+    },
+    {
+      "slug": "hound-of-the-baskervilles",
+      "title": "Sherlock Holmes: The Hound of the Baskervilles",
+      "category": "theatre",
+      "note": "",
+      "image": "assets/img/shows/hound-of-the-baskervilles.jpg",
+      "width": 800,
+      "height": 800,
+      "featured": false,
+      "tile": "dark"
+    },
+    {
+      "slug": "little-voice",
+      "title": "Little Voice",
+      "category": "theatre",
+      "note": "",
+      "image": "assets/img/shows/little-voice.jpg",
+      "width": 800,
+      "height": 800,
+      "featured": false,
+      "tile": "light"
+    },
+    {
+      "slug": "just-so",
+      "title": "Just So",
+      "category": "theatre",
+      "note": "",
+      "image": "assets/img/shows/just-so.jpg",
+      "width": 800,
+      "height": 800,
+      "featured": false,
+      "tile": "dark"
+    },
+    {
+      "slug": "rat-pack",
+      "title": "The Rat Pack: Live from Las Vegas",
+      "category": "live",
+      "note": "",
+      "image": "assets/img/shows/rat-pack.jpg",
+      "width": 280,
+      "height": 387,
+      "featured": false,
+      "tile": "light"
+    },
+    {
+      "slug": "p-and-o",
+      "title": "P&O Cruises",
+      "category": "cruise",
+      "note": "",
+      "image": "assets/img/shows/p-and-o.jpg",
+      "width": 300,
+      "height": 300,
+      "featured": false,
+      "tile": "light"
+    },
+    {
+      "slug": "aida-cruises",
+      "title": "AIDA Cruises",
+      "category": "cruise",
+      "note": "",
+      "image": "assets/img/shows/aida-cruises.jpg",
+      "width": 800,
+      "height": 600,
+      "featured": false,
+      "tile": "light"
+    },
+    {
+      "slug": "carnival",
+      "title": "Carnival Cruise Line",
+      "category": "cruise",
+      "note": "",
+      "image": "assets/img/shows/carnival.jpg",
+      "width": 570,
+      "height": 400,
+      "featured": false,
+      "tile": "light"
+    }
+  ]
+}

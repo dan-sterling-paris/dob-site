@@ -1,0 +1,23 @@
+{
+  "name": "Debbie O'Brien Casting",
+  "short": "DOB Casting",
+  "url": "https://www.debbieobrien.net",
+  "tagline": "Theatre, TV & Film Casting & Children's Casting and Administration",
+  "email": "info@debbieobrien.net",
+  "phone_display": "01462 742919",
+  "phone_intl": "+44 1462 742919",
+  "phone_href": "+441462742919",
+  "address": {
+    "street": "72 High Street",
+    "locality": "Ashwell",
+    "near": "Nr. Baldock",
+    "region": "Hertfordshire",
+    "postcode": "SG7 5NS",
+    "country": "GB"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/dobcasting",
+    "twitter": "https://twitter.com/dobcasting",
+    "twitter_handle": "@dobcasting"
+  }
+}

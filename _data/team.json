@@ -1,0 +1,63 @@
+{
+  "team": [
+    {
+      "name": "Debbie O'Brien",
+      "role": "Casting Director",
+      "email": null,
+      "photo": "assets/img/team/debbie-obrien.jpg",
+      "width": 279,
+      "height": 350,
+      "lead": true,
+      "phone": true
+    },
+    {
+      "name": "Dan Blumenau",
+      "role": "Casting Associate",
+      "email": "dan@debbieobrien.net",
+      "photo": null
+    },
+    {
+      "name": "Claire Cassidy",
+      "role": "Children's Administration",
+      "email": "claire@debbieobrien.net",
+      "photo": "assets/img/team/claire-cassidy.jpg",
+      "width": 296,
+      "height": 370
+    },
+    {
+      "name": "Nicky Campbell",
+      "role": "Office Administrator",
+      "aka": "“The Agents’ Friend”",
+      "email": null,
+      "photo": null
+    },
+    {
+      "name": "Sophia Lewis",
+      "role": "Casting Assistant",
+      "email": null,
+      "photo": "assets/img/team/sophia-lewis.jpg",
+      "width": 301,
+      "height": 376
+    },
+    {
+      "name": "Sophie Matthew",
+      "role": "Casting Assistant",
+      "email": null,
+      "photo": "assets/img/team/sophie-matthew.jpg",
+      "width": 195,
+      "height": 293
+    },
+    {
+      "name": "Adam Bailey",
+      "role": "Casting Assistant",
+      "email": null,
+      "photo": null
+    },
+    {
+      "name": "Mari McGinlay",
+      "role": "Casting Assistant",
+      "email": null,
+      "photo": null
+    }
+  ]
+}
