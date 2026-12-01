@@ -8,7 +8,13 @@
       "width": 279,
       "height": 350,
       "lead": true,
-      "phone": true
+      "phone": true,
+      "bio": [
+        "Debbie O'Brien's West End credits include The King and I and Chitty Chitty Bang Bang at the London Palladium, Grease and Soul Train at the Victoria Palace, Saturday Night Fever at the Apollo Victoria, Rent at the Shaftesbury, Carmen Jones at the Old Vic and Show Boat at the Royal Albert Hall. She has cast The Rocky Horror Show in four West End theatres.",
+        "More recently she has cast The Choir of Man at the Arts Theatre, Dirty Dancing at the Dominion Theatre and I'm Every Woman: The Chaka Khan Musical, and was London children's casting director for the RSC's Titus Andronicus at Hampstead Theatre.",
+        "Her touring, regional and international work includes Starlight Express, Thriller Live, Priscilla Queen of the Desert, Once, Jersey Boys, Kinky Boots, Million Dollar Quartet and Hugh Jackman: The Show. She has also cast opera for English National Opera and the Royal Albert Hall, and television including the BBC's How Do You Solve a Problem Like Maria?"
+      ],
+      "summary": "Debbie O'Brien's casting has played the London Palladium, the Victoria Palace, the Old Vic and the Royal Albert Hall, and toured the UK and beyond. Recent productions include The Choir of Man, Dirty Dancing and I'm Every Woman: The Chaka Khan Musical."
     },
     {
       "name": "Dan Blumenau",

@@ -1,13 +1,13 @@
 # Debbie O'Brien Casting — debbieobrien.net
 
-A static portfolio website for Debbie O'Brien Casting, positioned around Debbie's standing in London theatre casting. It has no framework and no runtime dependencies, so any static host can serve it.
+A static portfolio website for Debbie O'Brien Casting, built around Debbie's West End, touring and screen credits. It has no framework and no runtime dependencies, so any static host can serve it.
 
 ## Pages
 
 | URL | Page |
 | --- | --- |
 | `/` | Home: hero, scrolling production reel, selected work, cruise line clients, company intro |
-| `/our-shows.html` | Full portfolio with category filters and a lightbox |
+| `/our-shows.html` | Artwork portfolio with category filters and a lightbox, then the full credits list |
 | `/our-team.html` | The team |
 | `/contact.html` | Email, phone, postal address and direct contacts |
 | `/404.html` | Not-found page (`noindex`) |
@@ -20,7 +20,8 @@ All content lives in `_data/`:
 
 - `_data/site.json`: company name, email, phone, address, social links
 - `_data/shows.json`: productions. `category` is `theatre`, `live` or `cruise`. Set `featured: true` to show a production on the home page; nine featured productions fill the home grid exactly. `tile` is `light` for artwork on a white background and `dark` otherwise.
-- `_data/team.json`: team members. The first entry is shown as the lead.
+- `_data/team.json`: team members. The first entry is shown as the lead, with `summary` (home page) and `bio` (team page).
+- `_data/credits.json`: Debbie's full credits list, grouped, as shown on the Our Shows page. `sources` records where each credit was verified.
 
 After editing, rebuild:
 

@@ -1,0 +1,358 @@
+{
+  "sources": [
+    "https://associatedstudios.co.uk/guest-tutors/debbie-obrien",
+    "https://www.birmingham-rep.co.uk/bio/debbie-obrien",
+    "https://www.broadwayworld.com/people/DEBBIE-OBRIEN/",
+    "https://www.hampsteadtheatre.com/whats-on/2025/titus-andronicus/"
+  ],
+  "groups": [
+    {
+      "id": "recent",
+      "label": "Recent",
+      "items": [
+        {
+          "title": "I'm Every Woman: The Chaka Khan Musical",
+          "venue": "London premiere, 2026"
+        },
+        {
+          "title": "Titus Andronicus",
+          "venue": "RSC at Hampstead Theatre, 2025",
+          "note": "London children's casting"
+        },
+        {
+          "title": "Dirty Dancing",
+          "venue": "Dominion Theatre, 2023"
+        },
+        {
+          "title": "The Choir of Man",
+          "venue": "Arts Theatre, West End, and UK & Ireland tour"
+        }
+      ]
+    },
+    {
+      "id": "west-end",
+      "label": "West End",
+      "items": [
+        {
+          "title": "The King and I",
+          "venue": "London Palladium"
+        },
+        {
+          "title": "Chitty Chitty Bang Bang",
+          "venue": "London Palladium"
+        },
+        {
+          "title": "Show Boat",
+          "venue": "Royal Albert Hall"
+        },
+        {
+          "title": "Carmen Jones",
+          "venue": "Old Vic"
+        },
+        {
+          "title": "Grease",
+          "venue": "Victoria Palace"
+        },
+        {
+          "title": "Soul Train",
+          "venue": "Victoria Palace"
+        },
+        {
+          "title": "Always",
+          "venue": "Victoria Palace"
+        },
+        {
+          "title": "The Rocky Horror Show",
+          "venue": "Queen's, Piccadilly, Duke of York's and Victoria Palace"
+        },
+        {
+          "title": "Saturday Night Fever",
+          "venue": "Apollo Victoria"
+        },
+        {
+          "title": "Rent",
+          "venue": "Shaftesbury"
+        },
+        {
+          "title": "Napoleon",
+          "venue": "Shaftesbury"
+        },
+        {
+          "title": "Smokey Joe's Café",
+          "venue": "Prince of Wales"
+        },
+        {
+          "title": "The Rat Pack: Live from Las Vegas",
+          "venue": "Savoy"
+        },
+        {
+          "title": "Peter Pan",
+          "venue": "Savoy"
+        },
+        {
+          "title": "The Pirates of Penzance",
+          "venue": "Savoy"
+        },
+        {
+          "title": "Fame",
+          "venue": "Aldwych"
+        },
+        {
+          "title": "The Snowman",
+          "venue": "Peacock"
+        },
+        {
+          "title": "Dancing in the Streets",
+          "venue": "Playhouse"
+        },
+        {
+          "title": "Hedwig and the Angry Inch",
+          "venue": "Playhouse"
+        },
+        {
+          "title": "Daisy Pulls It Off",
+          "venue": "Lyric"
+        },
+        {
+          "title": "Mum's the Word",
+          "venue": "Albery"
+        },
+        {
+          "title": "Madame Melville",
+          "venue": "Vaudeville"
+        },
+        {
+          "title": "La Cava",
+          "venue": "Piccadilly"
+        },
+        {
+          "title": "Steaming",
+          "venue": "Piccadilly"
+        },
+        {
+          "title": "Ain't Misbehavin'",
+          "venue": "Apollo"
+        },
+        {
+          "title": "Disgracefully Yours",
+          "venue": "Comedy"
+        }
+      ]
+    },
+    {
+      "id": "touring",
+      "label": "Touring and further productions",
+      "items": [
+        {
+          "title": "Starlight Express"
+        },
+        {
+          "title": "Thriller Live"
+        },
+        {
+          "title": "Priscilla Queen of the Desert"
+        },
+        {
+          "title": "American Idiot"
+        },
+        {
+          "title": "Jackie"
+        },
+        {
+          "title": "Flashdance"
+        },
+        {
+          "title": "Our House"
+        },
+        {
+          "title": "Sinatra"
+        },
+        {
+          "title": "20th Century Boy"
+        },
+        {
+          "title": "Knights of the Rose"
+        },
+        {
+          "title": "The Knowledge"
+        },
+        {
+          "title": "Close to You"
+        },
+        {
+          "title": "Anything Goes"
+        },
+        {
+          "title": "Mack and Mabel"
+        },
+        {
+          "title": "A Chorus Line"
+        },
+        {
+          "title": "The Threepenny Opera"
+        },
+        {
+          "title": "What a Feeling"
+        },
+        {
+          "title": "Sweet Soul Music"
+        },
+        {
+          "title": "Dirty Dusting"
+        },
+        {
+          "title": "Mahabharata"
+        },
+        {
+          "title": "Bratz: Passion for Fashion"
+        },
+        {
+          "title": "A Tribute to the Blues Brothers"
+        },
+        {
+          "title": "The Misanthrope"
+        },
+        {
+          "title": "Rosencrantz and Guildenstern Are Dead"
+        },
+        {
+          "title": "Othello"
+        },
+        {
+          "title": "Trafford Tanzi"
+        },
+        {
+          "title": "The Harder They Come"
+        },
+        {
+          "title": "Wild Animus"
+        }
+      ]
+    },
+    {
+      "id": "regional",
+      "label": "Regional and international",
+      "items": [
+        {
+          "title": "Hugh Jackman: The Show"
+        },
+        {
+          "title": "Once"
+        },
+        {
+          "title": "Jersey Boys"
+        },
+        {
+          "title": "Kinky Boots"
+        },
+        {
+          "title": "Million Dollar Quartet"
+        },
+        {
+          "title": "Cruel Intentions"
+        },
+        {
+          "title": "Room"
+        },
+        {
+          "title": "Playboy of the West Indies"
+        },
+        {
+          "title": "We'll Live and Die in These Towns"
+        },
+        {
+          "title": "Bubbly Black Girl Sheds Her Chameleon Skin"
+        },
+        {
+          "title": "Friends! The Musical Parody"
+        },
+        {
+          "title": "Trio"
+        },
+        {
+          "title": "The Birds and the Bees"
+        },
+        {
+          "title": "Never Lost at Home"
+        },
+        {
+          "title": "Noise Boys"
+        },
+        {
+          "title": "Amadeus",
+          "venue": "Wilton's Music Hall"
+        },
+        {
+          "title": "Poison",
+          "venue": "Tricycle Theatre"
+        },
+        {
+          "title": "Ain't Misbehavin'",
+          "venue": "Tricycle Theatre"
+        },
+        {
+          "title": "Dick Whittington",
+          "venue": "Sadler's Wells"
+        }
+      ]
+    },
+    {
+      "id": "opera",
+      "label": "Opera",
+      "items": [
+        {
+          "title": "Eugene Onegin",
+          "venue": "English National Opera",
+          "note": "Specialist casting"
+        },
+        {
+          "title": "La Bohème",
+          "venue": "Royal Albert Hall",
+          "note": "Specialist casting"
+        }
+      ]
+    },
+    {
+      "id": "screen",
+      "label": "Television and film",
+      "items": [
+        {
+          "title": "How Do You Solve a Problem Like Maria?",
+          "venue": "BBC"
+        },
+        {
+          "title": "Grease Is the Word",
+          "venue": "Talkback Thames"
+        },
+        {
+          "title": "Amahl and the Night Visitors",
+          "venue": "BBC"
+        },
+        {
+          "title": "Planet Cook",
+          "venue": "BBC / Platinum Films"
+        },
+        {
+          "title": "Mimi's World"
+        },
+        {
+          "title": "Waybuloo"
+        },
+        {
+          "title": "Grandpa in My Pocket"
+        },
+        {
+          "title": "What's Your News?"
+        },
+        {
+          "title": "Wonder",
+          "venue": "Feature film"
+        },
+        {
+          "title": "Harvest",
+          "venue": "Feature film"
+        }
+      ]
+    }
+  ]
+}

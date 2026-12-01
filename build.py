@@ -20,6 +20,8 @@ DATA = ROOT / "_data"
 site = json.loads((DATA / "site.json").read_text(encoding="utf-8"))
 shows_data = json.loads((DATA / "shows.json").read_text(encoding="utf-8"))
 team = json.loads((DATA / "team.json").read_text(encoding="utf-8"))["team"]
+credits = json.loads((DATA / "credits.json").read_text(encoding="utf-8"))
+CREDIT_GROUPS = credits["groups"]
 
 SHOWS = shows_data["shows"]
 CATEGORIES = shows_data["categories"]
@@ -105,7 +107,7 @@ def org_node():
         "@id": ORG_ID,
         "name": site["name"],
         "alternateName": site["short"],
-        "description": "One of the best-known names in London theatre casting: theatre, TV & film casting and children's casting and administration.",
+        "description": "Casting for the West End, UK and international tours, opera, television and film, and children's casting and administration.",
         "areaServed": {"@type": "City", "name": "London"},
         "url": BASE + "/",
         "logo": {"@type": "ImageObject", "url": absolute("assets/img/logo-512.png"), "width": 512, "height": 512},
@@ -121,7 +123,7 @@ def org_node():
             "addressCountry": a["country"],
         },
         "employee": [{"@id": person_id(m)} for m in team],
-        "knowsAbout": ["London theatre casting", "Theatre casting", "Musical theatre casting", "TV casting", "Film casting", "Children's casting", "Children's administration"],
+        "knowsAbout": ["West End casting", "Theatre casting", "Musical theatre casting", "Opera casting", "TV casting", "Film casting", "Children's casting", "Children's administration"],
         "sameAs": [site["social"]["facebook"], site["social"]["twitter"]],
     }
 
@@ -146,7 +148,7 @@ def person_node(m):
         "worksFor": {"@id": ORG_ID},
     }
     if m.get("lead"):
-        node["description"] = "Casting Director; one of the best-known names in London theatre casting."
+        node["description"] = m.get("summary", m["role"])
     if m.get("photo"):
         node["image"] = absolute(m["photo"])
     if m.get("email"):
@@ -253,7 +255,7 @@ def footer(extra=""):
           {LOGO_SVG}
           <span class="brand-name">Debbie O&rsquo;Brien<small>Casting</small></span>
         </a>
-        <p>London theatre, TV &amp; film casting, and children&rsquo;s casting and administration.</p>
+        <p>Casting for theatre, TV and film, and children&rsquo;s casting and administration.</p>
         <div class="social">
           <a href="{e(site['social']['facebook'])}" rel="noopener" target="_blank" aria-label="Debbie O'Brien Casting on Facebook">{ICON['facebook']}</a>
           <a href="{e(site['social']['twitter'])}" rel="noopener" target="_blank" aria-label="Debbie O'Brien Casting on X (Twitter)">{ICON['x']}</a>
@@ -364,9 +366,9 @@ def build_home():
 
     page = {
         "path": "",
-        "title": "Debbie O'Brien Casting | London Theatre, TV & Film Casting",
+        "title": "Debbie O'Brien Casting | West End, Touring, TV & Film",
         "og_title": "Debbie O'Brien Casting",
-        "description": "Debbie O'Brien is one of the best-known names in London theatre casting. Theatre, TV, film and children's casting; credits include Starlight Express.",
+        "description": "Casting director Debbie O'Brien and team: West End and touring musicals, opera, TV, film and children's casting. Credits include Grease and The Choir of Man.",
         "graph": [
             org_node(),
             website_node(),
@@ -375,7 +377,7 @@ def build_home():
                 "@type": "WebPage",
                 "@id": canonical + "#webpage",
                 "url": canonical,
-                "name": "Debbie O'Brien Casting | London Theatre, TV & Film Casting",
+                "name": "Debbie O'Brien Casting | West End, Touring, TV & Film",
                 "isPartOf": {"@id": WEBSITE_ID},
                 "about": {"@id": ORG_ID},
                 "primaryImageOfPage": {"@type": "ImageObject", "url": absolute("assets/img/og-image.jpg")},
@@ -387,6 +389,17 @@ def build_home():
     featured_html = "\n".join(
         f'<li>{work_tile(s, "our-shows.html#" + s["slug"])}</li>' for s in featured
     )
+    recent = next(g for g in CREDIT_GROUPS if g["id"] == "recent")["items"]
+    recent_html = "\n".join(
+        f'<li><strong>{t(c["title"])}</strong><span>{t(c["venue"])}{" &middot; " + t(c["note"]) if c.get("note") else ""}</span></li>'
+        for c in recent
+    )
+    stages = ["London Palladium", "Victoria Palace", "Old Vic", "Royal Albert Hall", "Apollo Victoria", "Shaftesbury",
+              "Prince of Wales", "Savoy", "Dominion", "Aldwych", "Peacock", "Arts Theatre", "Hampstead Theatre"]
+    stages_html = " ".join(
+        f'<span class="stage">{t(s)}{"" if i == len(stages) - 1 else " <i aria-hidden=\"true\">&middot;</i>"}</span>'
+        for i, s in enumerate(stages)
+    )
     cruise_html = "\n".join(
         f'<li>{picture(s["image"], show_alt(s), s["width"], s["height"], sizes="(max-width: 480px) 50vw, 300px")}</li>'
         for s in cruise
@@ -396,9 +409,9 @@ def build_home():
 <main id="main">
   <section class="hero" aria-labelledby="hero-title">
     <div class="wrap">
-      <p class="eyebrow">London Theatre Casting</p>
+      <p class="eyebrow">Casting Director</p>
       <h1 id="hero-title">Debbie O&rsquo;Brien<br><em>Casting</em></h1>
-      <p class="hero-lead">One of the best-known names in London theatre casting. Debbie O&rsquo;Brien and her team cast musicals, plays and live entertainment, alongside TV, film and children&rsquo;s casting.</p>
+      <p class="hero-lead">Casting for the West End, UK and international tours, opera, television and film, alongside children&rsquo;s casting and administration.</p>
       <ul class="hero-disciplines" aria-label="What we cast">
         <li>Theatre</li><li>TV &amp; Film</li><li>Children&rsquo;s Casting</li>
       </ul>
@@ -432,7 +445,24 @@ def build_home():
     </div>
   </section>
 
-  <section class="section section-alt" aria-labelledby="cruise-title">
+  <section class="section section-alt" aria-labelledby="recent-title">
+    <div class="wrap stages">
+      <div>
+        <p class="eyebrow">Recent credits</p>
+        <h2 id="recent-title" class="visually-hidden">Recent credits</h2>
+        <ul class="recent-list">
+          {recent_html}
+        </ul>
+      </div>
+      <div>
+        <p class="eyebrow">London stages</p>
+        <p class="stage-names">{stages_html}</p>
+        <a class="link-arrow" href="our-shows.html#credits">All credits <span aria-hidden="true">&rarr;</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="cruise-title">
     <div class="wrap">
       <div class="section-head">
         <div>
@@ -447,21 +477,24 @@ def build_home():
     </div>
   </section>
 
-  <section class="section" aria-labelledby="about-title">
+  <section class="section section-alt" aria-labelledby="about-title">
     <div class="wrap split">
       <div class="split-media">
         {picture(lead['photo'], "Debbie O'Brien, Casting Director", lead['width'], lead['height'])}
       </div>
       <div>
-        <p class="eyebrow">The company</p>
-        <h2 id="about-title">A name London theatre knows</h2>
-        <p>Debbie O&rsquo;Brien is one of the most recognised casting directors in London theatre. She leads a team of casting associates, assistants and administrators working across theatre, TV and film, and children&rsquo;s casting.</p>
+        <p class="eyebrow">Casting Director</p>
+        <h2 id="about-title">Debbie O&rsquo;Brien</h2>
+        <p>{t(lead['summary'])}</p>
         <ul class="services">
-          <li><span>01</span>Theatre Casting</li>
-          <li><span>02</span>TV &amp; Film Casting</li>
-          <li><span>03</span>Children&rsquo;s Casting &amp; Administration</li>
+          <li>Theatre casting</li>
+          <li>TV &amp; film casting</li>
+          <li>Children&rsquo;s casting &amp; administration</li>
         </ul>
-        <a class="link-arrow" href="our-team.html">Meet the team <span aria-hidden="true">&rarr;</span></a>
+        <div class="btn-row">
+          <a class="link-arrow" href="our-team.html#debbie-obrien">Debbie&rsquo;s biography <span aria-hidden="true">&rarr;</span></a>
+          <a class="link-arrow" href="our-team.html">Meet the team <span aria-hidden="true">&rarr;</span></a>
+        </div>
       </div>
     </div>
   </section>
@@ -485,8 +518,8 @@ def build_shows():
     path = "our-shows.html"
     canonical = absolute(path)
     trail = [("Home", BASE + "/"), ("Our Shows", canonical)]
-    title = "Our Shows: Casting Portfolio | Debbie O'Brien Casting"
-    desc = "Productions cast by Debbie O'Brien Casting, including Starlight Express, Hugh Jackman's world tour, Thriller Live, Annie, Kinky Boots and cruise line shows."
+    title = "Our Shows: Credits & Portfolio | Debbie O'Brien Casting"
+    desc = "Productions cast by Debbie O'Brien, from The Rocky Horror Show, Grease and Chitty Chitty Bang Bang to The Choir of Man, Dirty Dancing and Starlight Express."
 
     item_list = {
         "@type": "ItemList",
@@ -541,6 +574,18 @@ def build_shows():
         f'<li id="{s["slug"]}" data-category="{s["category"]}">{work_tile(s, s["image"], heading="h2", eager=i < 4, lightbox=True)}</li>'
         for i, s in enumerate(SHOWS)
     )
+    def credit(c):
+        meta = " &middot; ".join(t(x) for x in (c.get("venue"), c.get("note")) if x)
+        meta_html = f'<span>{meta}</span>' if meta else ""
+        return f'<li><strong>{t(c["title"])}</strong>{meta_html}</li>'
+
+    credits_html = "\n".join(
+        f'''<div class="credit-group" id="credits-{g["id"]}">
+        <h3>{t(g["label"])}</h3>
+        <ul class="credit-list{' compact' if not any(c.get('venue') for c in g['items']) else ''}">{"".join(credit(c) for c in g["items"])}</ul>
+      </div>'''
+        for g in CREDIT_GROUPS
+    )
     lightbox = """<dialog class="lightbox" data-lightbox aria-label="Production artwork">
   <div class="lightbox-inner">
     <figure>
@@ -559,7 +604,8 @@ def build_shows():
     <div class="wrap">
       {breadcrumb_html(trail)}
       <h1>Our Shows</h1>
-      <p>A selection of our recent work: musicals and plays, world tours and live spectaculars, and entertainment for the world&rsquo;s leading cruise lines.</p>
+      <p>Artwork from a selection of our productions, followed by Debbie&rsquo;s full list of credits across the West End, touring, opera and screen.</p>
+      <a class="link-arrow" href="#credits">Jump to credits <span aria-hidden="true">&darr;</span></a>
     </div>
   </section>
 
@@ -572,6 +618,18 @@ def build_shows():
       <ul class="grid" data-portfolio>
         {tiles}
       </ul>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="credits" aria-labelledby="credits-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Debbie O&rsquo;Brien</p>
+          <h2 id="credits-title">Credits</h2>
+        </div>
+      </div>
+      {credits_html}
     </div>
   </section>
 
@@ -594,7 +652,7 @@ def build_team():
     canonical = absolute(path)
     trail = [("Home", BASE + "/"), ("Our Team", canonical)]
     title = "Our Team | Debbie O'Brien Casting"
-    desc = "Meet Debbie O'Brien, one of the best-known names in London theatre casting, and her team of casting associates, assistants and administrators."
+    desc = "Debbie O'Brien's casting credits span the West End, UK tours, opera and television. Meet her and the Debbie O'Brien Casting team."
     lead, rest = team[0], team[1:]
     page = {
         "path": path,
@@ -652,7 +710,7 @@ def build_team():
         <div>
           <h2>{t(lead['name'])}</h2>
           <span class="role">{e(lead['role'])}</span>
-          <p class="lead-intro">One of the best-known names in London theatre casting.</p>
+          <div class="bio">{"".join(f"<p>{t(p)}</p>" for p in lead.get("bio", []))}</div>
           <ul class="contact-lines">
             <li><a href="tel:{e(site['phone_href'])}">T: {e(site['phone_display'])}</a></li>
             <li><a href="mailto:{e(site['email'])}">{e(site['email'])}</a></li>
