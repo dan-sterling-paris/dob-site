@@ -14,7 +14,8 @@
       "width": 750,
       "height": 375,
       "featured": true,
-      "tile": "dark"
+      "tile": "dark",
+      "bg": "#d88d5f"
     },
     {
       "slug": "fashion-freak-show",
@@ -25,7 +26,8 @@
       "width": 900,
       "height": 676,
       "featured": true,
-      "tile": "light"
+      "tile": "light",
+      "bg": "#ffffff"
     },
     {
       "slug": "starlight-express",
@@ -36,7 +38,8 @@
       "width": 900,
       "height": 900,
       "featured": true,
-      "tile": "dark"
+      "tile": "dark",
+      "bg": "#01002a"
     },
     {
       "slug": "thriller-live",
@@ -47,7 +50,8 @@
       "width": 678,
       "height": 399,
       "featured": true,
-      "tile": "dark"
+      "tile": "dark",
+      "bg": "#711b22"
     },
     {
       "slug": "annie",
@@ -58,7 +62,8 @@
       "width": 300,
       "height": 420,
       "featured": true,
-      "tile": "dark"
+      "tile": "dark",
+      "bg": "#488ac7"
     },
     {
       "slug": "the-bodyguard",
@@ -69,7 +74,8 @@
       "width": 460,
       "height": 260,
       "featured": true,
-      "tile": "dark"
+      "tile": "dark",
+      "bg": "#272c4e"
     },
     {
       "slug": "american-idiot",
@@ -80,7 +86,8 @@
       "width": 223,
       "height": 284,
       "featured": false,
-      "tile": "light"
+      "tile": "light",
+      "bg": "#ffffff"
     },
     {
       "slug": "caroline-or-change",
@@ -91,7 +98,8 @@
       "width": 360,
       "height": 600,
       "featured": true,
-      "tile": "dark"
+      "tile": "dark",
+      "bg": "#11122d"
     },
     {
       "slug": "million-dollar-quartet",
@@ -102,7 +110,8 @@
       "width": 900,
       "height": 506,
       "featured": true,
-      "tile": "dark"
+      "tile": "dark",
+      "bg": "#08011f"
     },
     {
       "slug": "peter-pan",
@@ -113,7 +122,8 @@
       "width": 460,
       "height": 375,
       "featured": false,
-      "tile": "dark"
+      "tile": "dark",
+      "bg": "#034b77"
     },
     {
       "slug": "seussical",
@@ -124,7 +134,8 @@
       "width": 900,
       "height": 506,
       "featured": false,
-      "tile": "dark"
+      "tile": "dark",
+      "bg": "#060945"
     },
     {
       "slug": "grandma-saves-the-day",
@@ -135,7 +146,8 @@
       "width": 866,
       "height": 577,
       "featured": false,
-      "tile": "dark"
+      "tile": "dark",
+      "bg": "#dad7d6"
     },
     {
       "slug": "above-the-stag",
@@ -146,7 +158,8 @@
       "width": 250,
       "height": 250,
       "featured": false,
-      "tile": "light"
+      "tile": "light",
+      "bg": "#fefefe"
     },
     {
       "slug": "pinocchio",
@@ -157,7 +170,8 @@
       "width": 900,
       "height": 436,
       "featured": false,
-      "tile": "dark"
+      "tile": "dark",
+      "bg": "#447598"
     },
     {
       "slug": "title-of-show",
@@ -168,7 +182,8 @@
       "width": 610,
       "height": 343,
       "featured": false,
-      "tile": "light"
+      "tile": "light",
+      "bg": "#ffffff"
     },
     {
       "slug": "grease",
@@ -179,7 +194,8 @@
       "width": 900,
       "height": 223,
       "featured": false,
-      "tile": "dark"
+      "tile": "dark",
+      "bg": "#aa0b73"
     },
     {
       "slug": "silk-road",
@@ -190,7 +206,8 @@
       "width": 636,
       "height": 900,
       "featured": false,
-      "tile": "dark"
+      "tile": "dark",
+      "bg": "#174a4f"
     },
     {
       "slug": "kinky-boots",
@@ -201,7 +218,8 @@
       "width": 230,
       "height": 355,
       "featured": true,
-      "tile": "light"
+      "tile": "light",
+      "bg": "#ffffff"
     },
     {
       "slug": "norwegian-cruise-line",
@@ -212,7 +230,8 @@
       "width": 640,
       "height": 480,
       "featured": false,
-      "tile": "light"
+      "tile": "light",
+      "bg": "#ffffff"
     },
     {
       "slug": "jackie",
@@ -223,7 +242,8 @@
       "width": 400,
       "height": 485,
       "featured": false,
-      "tile": "dark"
+      "tile": "dark",
+      "bg": "#019dc5"
     },
     {
       "slug": "hound-of-the-baskervilles",
@@ -234,7 +254,8 @@
       "width": 800,
       "height": 800,
       "featured": false,
-      "tile": "dark"
+      "tile": "dark",
+      "bg": "#c1602b"
     },
     {
       "slug": "little-voice",
@@ -245,7 +266,8 @@
       "width": 800,
       "height": 800,
       "featured": false,
-      "tile": "light"
+      "tile": "light",
+      "bg": "#ffffff"
     },
     {
       "slug": "just-so",
@@ -256,7 +278,8 @@
       "width": 800,
       "height": 800,
       "featured": false,
-      "tile": "dark"
+      "tile": "dark",
+      "bg": "#3fbbee"
     },
     {
       "slug": "rat-pack",
@@ -267,7 +290,8 @@
       "width": 280,
       "height": 387,
       "featured": false,
-      "tile": "light"
+      "tile": "light",
+      "bg": "#ffffff"
     },
     {
       "slug": "p-and-o",
@@ -278,7 +302,8 @@
       "width": 300,
       "height": 300,
       "featured": false,
-      "tile": "light"
+      "tile": "light",
+      "bg": "#ffffff"
     },
     {
       "slug": "aida-cruises",
@@ -289,7 +314,8 @@
       "width": 800,
       "height": 600,
       "featured": false,
-      "tile": "light"
+      "tile": "light",
+      "bg": "#ffffff"
     },
     {
       "slug": "carnival",
@@ -300,7 +326,8 @@
       "width": 570,
       "height": 400,
       "featured": false,
-      "tile": "light"
+      "tile": "light",
+      "bg": "#ffffff"
     }
   ]
 }

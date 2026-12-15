@@ -297,11 +297,9 @@ def breadcrumb_html(trail):
     return f'<nav class="breadcrumb" aria-label="Breadcrumb"><ol>{"".join(parts)}</ol></nav>'
 
 
-def work_tile(show, link, heading="h3", eager=False, lightbox=False, sizes="(max-width: 480px) 50vw, (max-width: 900px) 50vw, 400px"):
-    if show["tile"] == "light":
-        frame = '<div class="work-frame" style="background:#fff">'
-    else:
-        frame = f'<div class="work-frame"><span class="work-bg" style="background-image:url(\'{e(webp(show["image"], small=True))}\')"></span>'
+def work_tile(show, link, heading="h3", eager=False, lightbox=False, sizes="(max-width: 560px) 50vw, (max-width: 1100px) 33vw, 300px"):
+    light = " is-light" if show["tile"] == "light" else ""
+    frame = f'<div class="work-frame{light}" style="background-color:{e(show["bg"])}">'
     lb = f' data-lightbox-item data-title="{e(show["title"])}" data-meta="{e(show_meta(show))}"' if lightbox else ""
     return f"""<figure class="work">
   <a href="{e(link)}"{lb}>
@@ -356,7 +354,7 @@ def build_home():
     def marquee_set(hidden):
         out = []
         for i, s in enumerate(stage):
-            h = 180
+            h = 150
             w = round(s["width"] * h / s["height"])
             alt = "" if hidden else show_alt(s)
             load = "lazy" if hidden or i > 5 else "eager"
@@ -408,16 +406,17 @@ def build_home():
     body = f"""
 <main id="main">
   <section class="hero" aria-labelledby="hero-title">
-    <div class="wrap">
-      <p class="eyebrow">Casting Director</p>
-      <h1 id="hero-title">Debbie O&rsquo;Brien<br><em>Casting</em></h1>
-      <p class="hero-lead">Casting for the West End, UK and international tours, opera, television and film, alongside children&rsquo;s casting and administration.</p>
-      <ul class="hero-disciplines" aria-label="What we cast">
-        <li>Theatre</li><li>TV &amp; Film</li><li>Children&rsquo;s Casting</li>
-      </ul>
-      <div class="btn-row">
-        <a class="btn btn-solid" href="our-shows.html">View our work</a>
-        <a class="btn btn-ghost" href="contact.html">Get in touch</a>
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Casting Director</p>
+        <h1 id="hero-title">Debbie O&rsquo;Brien <em>Casting</em></h1>
+      </div>
+      <div class="hero-side">
+        <p class="hero-lead">Casting for the West End, UK and international tours, opera, television and film, alongside children&rsquo;s casting and administration.</p>
+        <div class="btn-row">
+          <a class="btn btn-solid" href="our-shows.html">View our work</a>
+          <a class="btn btn-ghost" href="contact.html">Get in touch</a>
+        </div>
       </div>
     </div>
   </section>
