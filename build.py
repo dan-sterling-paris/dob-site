@@ -390,10 +390,10 @@ def build_home():
     recent = next(g for g in CREDIT_GROUPS if g["id"] == "recent")["items"]
     recent_html = "\n".join(
         f'<li><strong>{t(c["title"])}</strong><span>{t(c["venue"])}{" &middot; " + t(c["note"]) if c.get("note") else ""}</span></li>'
-        for c in recent
+        for c in recent[:4]
     )
     stages = ["London Palladium", "Victoria Palace", "Old Vic", "Royal Albert Hall", "Apollo Victoria", "Shaftesbury",
-              "Prince of Wales", "Savoy", "Dominion", "Aldwych", "Peacock", "Arts Theatre", "Hampstead Theatre"]
+              "Prince of Wales", "Savoy", "Dominion", "Aldwych", "Peacock", "Soho Place", "Barbican", "Arts Theatre", "Hampstead Theatre"]
     stages_html = " ".join(
         f'<span class="stage">{t(s)}{"" if i == len(stages) - 1 else " <i aria-hidden=\"true\">&middot;</i>"}</span>'
         for i, s in enumerate(stages)

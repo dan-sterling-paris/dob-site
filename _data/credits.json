@@ -12,20 +12,104 @@
       "items": [
         {
           "title": "I'm Every Woman: The Chaka Khan Musical",
-          "venue": "London premiere, 2026"
+          "venue": "Peacock Theatre"
         },
         {
-          "title": "Titus Andronicus",
-          "venue": "RSC at Hampstead Theatre, 2025",
-          "note": "London children's casting"
+          "title": "Mutt House",
+          "venue": "Soho Place"
         },
         {
-          "title": "Dirty Dancing",
-          "venue": "Dominion Theatre, 2023"
+          "title": "Bill Pay The Musical",
+          "venue": "Dominion Theatre"
         },
         {
           "title": "The Choir of Man",
           "venue": "Arts Theatre, West End, and UK & Ireland tour"
+        },
+        {
+          "title": "Grayson: The Musical",
+          "venue": "The Pit, Barbican Theatre",
+          "note": "Children's casting"
+        },
+        {
+          "title": "High Society",
+          "venue": "Barbican Theatre and UK & Ireland tour",
+          "note": "Assisting Trafalgar Entertainment"
+        },
+        {
+          "title": "Titus Andronicus",
+          "venue": "RSC at Hampstead Theatre",
+          "note": "London children's casting"
+        },
+        {
+          "title": "Dirty Dancing",
+          "venue": "Dominion Theatre"
+        },
+        {
+          "title": "To Sir, With Love – A New Musical",
+          "venue": "Leeds Grand Theatre and Hull New Theatre"
+        },
+        {
+          "title": "The 39 Steps",
+          "venue": "Derby Theatre and Hull Truck Theatre"
+        },
+        {
+          "title": "Annie",
+          "venue": "No. 1 UK tour",
+          "note": "Children's casting"
+        },
+        {
+          "title": "The Bodyguard",
+          "venue": "UK and international tour",
+          "note": "Children's casting"
+        },
+        {
+          "title": "Waitress",
+          "venue": "Wimbledon New Theatre",
+          "note": "Children's casting"
+        },
+        {
+          "title": "Frankie Goes to Bollywood",
+          "venue": "UK tour"
+        },
+        {
+          "title": "Jesus Christ Superstar",
+          "venue": "International tour",
+          "note": "Helping to finish casting"
+        },
+        {
+          "title": "Starlight Express",
+          "venue": "Bochum"
+        },
+        {
+          "title": "Anne Boleyn: The Musical",
+          "venue": "Old Royal Naval College, Greenwich"
+        },
+        {
+          "title": "Can You Feel It? A Tribute to Michael & the Jacksons",
+          "venue": "Tour"
+        },
+        {
+          "title": "The Sound of Music",
+          "venue": "Cork Opera House",
+          "note": "Assisting Cork Opera House"
+        },
+        {
+          "title": "Aladdin",
+          "venue": "Cork Opera House"
+        },
+        {
+          "title": "Rapunzel",
+          "venue": "Leeds City Varieties"
+        },
+        {
+          "title": "Portland Spies",
+          "venue": "Exeter Northcott Theatre",
+          "note": "Assisting with the casting"
+        },
+        {
+          "title": "Return to the Forbidden Planet",
+          "venue": "Bush Studios"
         }
       ]
     },
@@ -293,6 +377,30 @@
         {
           "title": "Dick Whittington",
           "venue": "Sadler's Wells"
+        }
+      ]
+    },
+    {
+      "id": "cruise",
+      "label": "Cruise lines",
+      "items": [
+        {
+          "title": "The Choir of Man",
+          "venue": "Norwegian Encore"
+        },
+        {
+          "title": "Syd Norman's Pour House and Burn The Floor",
+          "venue": "Norwegian Cruise Line ships",
+          "note": "UK casting director"
+        },
+        {
+          "title": "Charlie and the Chocolate Factory",
+          "venue": "Legend of the Seas",
+          "note": "Children's casting"
+        },
+        {
+          "title": "AIDA Cruises",
+          "venue": "AIDA fleet"
         }
       ]
     },
