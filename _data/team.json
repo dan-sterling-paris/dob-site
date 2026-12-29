@@ -50,7 +50,9 @@
       "name": "Adam Bailey",
       "role": "Casting Assistant",
       "email": null,
-      "photo": null
+      "photo": "assets/img/team/adam-bailey.jpg",
+      "width": 320,
+      "height": 400
     }
   ]
 }
