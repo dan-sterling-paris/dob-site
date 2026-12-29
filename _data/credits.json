@@ -381,30 +381,6 @@
       ]
     },
     {
-      "id": "cruise",
-      "label": "Cruise lines",
-      "items": [
-        {
-          "title": "The Choir of Man",
-          "venue": "Norwegian Encore"
-        },
-        {
-          "title": "Syd Norman's Pour House and Burn The Floor",
-          "venue": "Norwegian Cruise Line ships",
-          "note": "UK casting director"
-        },
-        {
-          "title": "Charlie and the Chocolate Factory",
-          "venue": "Legend of the Seas",
-          "note": "Children's casting"
-        },
-        {
-          "title": "AIDA Cruises",
-          "venue": "AIDA fleet"
-        }
-      ]
-    },
-    {
       "id": "opera",
       "label": "Opera",
       "items": [

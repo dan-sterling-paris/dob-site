@@ -25,6 +25,7 @@ CREDIT_GROUPS = credits["groups"]
 
 SHOWS = shows_data["shows"]
 CATEGORIES = shows_data["categories"]
+CRUISE_LINES = shows_data["cruise_lines"]
 BASE = site["url"].rstrip("/")
 TODAY = datetime.date.today()
 ASSET_VERSION = TODAY.strftime("%Y%m%d")
@@ -52,11 +53,11 @@ def initials(name):
 
 
 def show_meta(show):
-    return show["note"] or CATEGORIES[show["category"]]
+    return " · ".join(x for x in (show.get("role"), show.get("venue")) if x) or CATEGORIES[show["category"]]
 
 
 def show_alt(show):
-    if show["category"] == "cruise":
+    if show.get("logo"):
         return f"{show['title']} logo"
     return f"{show['title']} production artwork"
 
@@ -348,7 +349,7 @@ def build_home():
     canonical = absolute("")
     featured = [s for s in SHOWS if s["featured"]]
     stage = [s for s in SHOWS if s["category"] != "cruise"]
-    cruise = [s for s in SHOWS if s["category"] == "cruise"]
+    cruise = CRUISE_LINES
     lead = team[0]
 
     def marquee_set(hidden):
@@ -399,7 +400,7 @@ def build_home():
         for i, s in enumerate(stages)
     )
     cruise_html = "\n".join(
-        f'<li>{picture(s["image"], show_alt(s), s["width"], s["height"], sizes="(max-width: 480px) 50vw, 300px")}</li>'
+        f'<li>{picture(s["image"], s["name"] + " logo", s["width"], s["height"], sizes="(max-width: 480px) 50vw, 300px")}</li>'
         for s in cruise
     )
 
@@ -518,7 +519,7 @@ def build_shows():
     canonical = absolute(path)
     trail = [("Home", BASE + "/"), ("Our Shows", canonical)]
     title = "Our Shows: Credits & Portfolio | Debbie O'Brien Casting"
-    desc = "Productions cast by Debbie O'Brien, from The Rocky Horror Show, Grease and Chitty Chitty Bang Bang to The Choir of Man, Dirty Dancing and Starlight Express."
+    desc = "Recent productions cast by Debbie O'Brien Casting, including The Choir of Man, High Society and Jesus Christ Superstar, plus her West End and touring credits."
 
     item_list = {
         "@type": "ItemList",
@@ -531,7 +532,7 @@ def build_shows():
                 "position": i + 1,
                 "url": f"{canonical}#{s['slug']}",
                 "item": {
-                    "@type": "Organization" if s["category"] == "cruise" else "CreativeWork",
+                    "@type": "Organization" if s.get("logo") else "CreativeWork",
                     "name": s["title"],
                     "image": absolute(s["image"]),
                 },
@@ -584,6 +585,7 @@ def build_shows():
         <ul class="credit-list{' compact' if not any(c.get('venue') for c in g['items']) else ''}">{"".join(credit(c) for c in g["items"])}</ul>
       </div>'''
         for g in CREDIT_GROUPS
+        if g["id"] != "recent"  # the recent credits are the portfolio above
     )
     lightbox = """<dialog class="lightbox" data-lightbox aria-label="Production artwork">
   <div class="lightbox-inner">
@@ -603,8 +605,8 @@ def build_shows():
     <div class="wrap">
       {breadcrumb_html(trail)}
       <h1>Our Shows</h1>
-      <p>Artwork from a selection of our productions, followed by Debbie&rsquo;s full list of credits across the West End, touring, opera and screen.</p>
-      <a class="link-arrow" href="#credits">Jump to credits <span aria-hidden="true">&darr;</span></a>
+      <p>Our recent productions, on stage, on tour and at sea, followed by Debbie&rsquo;s earlier credits across the West End, touring, opera and screen.</p>
+      <a class="link-arrow" href="#credits">Earlier credits <span aria-hidden="true">&darr;</span></a>
     </div>
   </section>
 
@@ -625,7 +627,7 @@ def build_shows():
       <div class="section-head">
         <div>
           <p class="eyebrow">Debbie O&rsquo;Brien</p>
-          <h2 id="credits-title">Credits</h2>
+          <h2 id="credits-title">Earlier credits</h2>
         </div>
       </div>
       {credits_html}

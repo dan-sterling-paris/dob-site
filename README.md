@@ -7,7 +7,7 @@ A static portfolio website for Debbie O'Brien Casting, built around Debbie's Wes
 | URL | Page |
 | --- | --- |
 | `/` | Home: hero, scrolling production reel, selected work, cruise line clients, company intro |
-| `/our-shows.html` | Artwork portfolio with category filters and a lightbox, then the full credits list |
+| `/our-shows.html` | Portfolio of recent productions with filters and a lightbox, then Debbie's earlier credits |
 | `/our-team.html` | The team |
 | `/contact.html` | Email, phone, postal address and direct contacts |
 | `/404.html` | Not-found page (`noindex`) |
@@ -19,7 +19,7 @@ The page URLs match the previous site, so existing search rankings and inbound l
 All content lives in `_data/`:
 
 - `_data/site.json`: company name, email, phone, address, social links
-- `_data/shows.json`: productions. `category` is `theatre`, `live` or `cruise`. Set `featured: true` to show a production on the home page; nine featured productions fill the home grid exactly. `tile` is `light` for artwork on a white background and `dark` otherwise.
+- `_data/shows.json`: the portfolio. `category` is `london`, `uk`, `international` or `cruise`. `role` (optional, e.g. "Children's casting") and `venue` make up the caption. Set `featured: true` to show a production on the home page; nine featured productions fill the home grid exactly. `tile` is `light` for artwork on a white background and `dark` otherwise, and `bg` is the colour behind the artwork (match its edge colour). `cruise_lines` holds the logos in the home page's cruise strip.
 - `_data/team.json`: team members. The first entry is shown as the lead, with `summary` (home page) and `bio` (team page).
 - `_data/credits.json`: Debbie's full credits list, grouped, as shown on the Our Shows page. `sources` records where each credit was verified.
 
