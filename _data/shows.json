@@ -9,14 +9,14 @@
     {
       "slug": "the-choir-of-man",
       "title": "The Choir of Man",
-      "category": "cruise",
-      "venue": "Norwegian Encore",
+      "category": "international",
       "image": "assets/img/shows/the-choir-of-man.jpg",
       "width": 1000,
       "height": 525,
       "featured": true,
       "tile": "dark",
-      "bg": "#1d1d19"
+      "bg": "#1d1d19",
+      "role": "Worldwide casting"
     },
     {
       "slug": "grayson-the-musical",
