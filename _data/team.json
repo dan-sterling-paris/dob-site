@@ -25,20 +25,6 @@
       "height": 400
     },
     {
-      "name": "Claire Cassidy",
-      "role": "Children's Administration",
-      "email": "claire@debbieobrien.net",
-      "photo": "assets/img/team/claire-cassidy.jpg",
-      "width": 296,
-      "height": 370
-    },
-    {
-      "name": "Nicky Campbell",
-      "role": "Emeritus Agents' Friend",
-      "email": null,
-      "photo": null
-    },
-    {
       "name": "Sophia Lewis",
       "role": "Casting Associate",
       "email": "slewis@debbieobrien.net",
@@ -53,6 +39,20 @@
       "photo": "assets/img/team/adam-bailey.jpg",
       "width": 320,
       "height": 400
+    },
+    {
+      "name": "Nicky Campbell",
+      "role": "Emeritus Agents' Friend",
+      "email": null,
+      "photo": null
+    },
+    {
+      "name": "Claire Cassidy",
+      "role": "Children's Administration",
+      "email": "claire@debbieobrien.net",
+      "photo": "assets/img/team/claire-cassidy.jpg",
+      "width": 296,
+      "height": 370
     }
   ]
 }
