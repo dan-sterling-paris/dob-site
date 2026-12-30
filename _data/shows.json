@@ -49,11 +49,12 @@
       "category": "london",
       "venue": "Peacock Theatre",
       "image": "assets/img/shows/im-every-woman.jpg",
-      "width": 1000,
-      "height": 500,
+      "width": 800,
+      "height": 600,
       "featured": true,
       "tile": "dark",
-      "bg": "#2d1b08"
+      "bg": "#140a0a",
+      "logo": true
     },
     {
       "slug": "annie",
@@ -62,11 +63,11 @@
       "role": "Children's casting",
       "venue": "No. 1 UK tour",
       "image": "assets/img/shows/annie.jpg",
-      "width": 300,
-      "height": 420,
-      "featured": false,
+      "width": 800,
+      "height": 600,
+      "featured": true,
       "tile": "dark",
-      "bg": "#8499b4"
+      "bg": "#0b2a6b"
     },
     {
       "slug": "rapunzel",
@@ -146,24 +147,25 @@
       "category": "uk",
       "venue": "Tour",
       "image": "assets/img/shows/can-you-feel-it.jpg",
-      "width": 1000,
-      "height": 750,
-      "featured": false,
+      "width": 800,
+      "height": 600,
+      "featured": true,
       "tile": "dark",
-      "bg": "#0d1f37"
+      "bg": "#000000",
+      "logo": true
     },
     {
       "slug": "the-sound-of-music",
       "title": "The Sound of Music",
       "category": "uk",
-      "role": "Assisting Cork Opera House",
       "venue": "Cork Opera House",
       "image": "assets/img/shows/the-sound-of-music.jpg",
       "width": 1000,
       "height": 565,
       "featured": false,
       "tile": "dark",
-      "bg": "#a68370"
+      "bg": "#a68370",
+      "assisted": true
     },
     {
       "slug": "aladdin",
@@ -181,14 +183,15 @@
       "slug": "high-society",
       "title": "High Society",
       "category": "london",
-      "role": "Assisting Trafalgar Entertainment",
+      "role": "With Trafalgar Entertainment",
       "venue": "Barbican Theatre and UK & Ireland tour",
       "image": "assets/img/shows/high-society.jpg",
       "width": 734,
       "height": 489,
-      "featured": true,
+      "featured": false,
       "tile": "light",
-      "bg": "#f4e8d0"
+      "bg": "#f4e8d0",
+      "assisted": true
     },
     {
       "slug": "jesus-christ-superstar",
@@ -199,9 +202,10 @@
       "image": "assets/img/shows/jesus-christ-superstar.jpg",
       "width": 1000,
       "height": 562,
-      "featured": true,
+      "featured": false,
       "tile": "dark",
-      "bg": "#372717"
+      "bg": "#372717",
+      "assisted": true
     },
     {
       "slug": "frankie-goes-to-bollywood",
@@ -222,11 +226,12 @@
       "role": "Children's casting",
       "venue": "UK and international tour",
       "image": "assets/img/shows/the-bodyguard.jpg",
-      "width": 460,
-      "height": 260,
+      "width": 1000,
+      "height": 750,
       "featured": true,
       "tile": "dark",
-      "bg": "#282e54"
+      "bg": "#000000",
+      "logo": true
     },
     {
       "slug": "waitress",
@@ -284,14 +289,14 @@
       "slug": "portland-spies",
       "title": "Portland Spies",
       "category": "uk",
-      "role": "Assisting with the casting",
       "venue": "Exeter Northcott Theatre",
       "image": "assets/img/shows/portland-spies.jpg",
       "width": 1000,
       "height": 562,
       "featured": false,
       "tile": "dark",
-      "bg": "#c43727"
+      "bg": "#c43727",
+      "assisted": true
     },
     {
       "slug": "return-to-the-forbidden-planet",

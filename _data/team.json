@@ -10,25 +10,25 @@
       "lead": true,
       "phone": true,
       "bio": [
-        "Debbie O'Brien's West End credits include The King and I and Chitty Chitty Bang Bang at the London Palladium, Grease and Soul Train at the Victoria Palace, Saturday Night Fever at the Apollo Victoria, Rent at the Shaftesbury, Carmen Jones at the Old Vic and Show Boat at the Royal Albert Hall. She has cast The Rocky Horror Show in four West End theatres.",
-        "More recently she has cast I'm Every Woman: The Chaka Khan Musical at the Peacock Theatre, Mutt House at Soho Place and Bill Pay The Musical at the Dominion Theatre, and casts The Choir of Man worldwide. Her children's casting includes Grayson: The Musical at the Barbican, the RSC's Titus Andronicus at Hampstead Theatre, and the UK tours of Annie and The Bodyguard.",
+        "Debbie O'Brien's West End credits include The King and I and Chitty Chitty Bang Bang at the London Palladium, Grease and Soul Train at the Victoria Palace, Priscilla Queen of the Desert at the Palace Theatre, Priscilla the Party! at Here at Outernet, Saturday Night Fever at the Apollo Victoria, Rent at the Shaftesbury, Carmen Jones at the Old Vic and Show Boat at the Royal Albert Hall. She has cast The Rocky Horror Show in four West End theatres.",
+        "More recently she has cast I'm Every Woman: The Chaka Khan Musical at the Peacock Theatre, Mutt House at Soho Place and Bill Pay The Musical at the Dominion Theatre, and casts The Choir of Man worldwide. Her children's casting includes Grayson: The Musical at the Barbican, the RSC's Titus Andronicus at Hampstead Theatre, and the UK tours of Annie and The Bodyguard. With Dan Blumenau based in Paris, the office also casts French-speaking and bilingual performers and holds auditions in Paris.",
         "Her touring, regional and international work includes Starlight Express, Thriller Live, Priscilla Queen of the Desert, Once, Jersey Boys, Kinky Boots, Million Dollar Quartet and Hugh Jackman: The Show. She has also cast opera for English National Opera and the Royal Albert Hall, and television including the BBC's How Do You Solve a Problem Like Maria?"
       ],
       "summary": "Debbie O'Brien's casting has played the London Palladium, the Victoria Palace, the Old Vic and the Royal Albert Hall, and toured the UK and beyond. Recent productions include I'm Every Woman: The Chaka Khan Musical, Mutt House and The Choir of Man."
-    },
-    {
-      "name": "Dan Blumenau",
-      "role": "Casting Associate",
-      "email": "dan@debbieobrien.net",
-      "photo": "assets/img/team/dan-blumenau.jpg",
-      "width": 320,
-      "height": 400
     },
     {
       "name": "Sophia Lewis",
       "role": "Casting Associate",
       "email": "slewis@debbieobrien.net",
       "photo": "assets/img/team/sophia-lewis.jpg",
+      "width": 320,
+      "height": 400
+    },
+    {
+      "name": "Dan Blumenau",
+      "role": "Casting Associate",
+      "email": "dan@debbieobrien.net",
+      "photo": "assets/img/team/dan-blumenau.jpg",
       "width": 320,
       "height": 400
     },
@@ -48,7 +48,7 @@
     },
     {
       "name": "Claire Cassidy",
-      "role": "Children's Administration",
+      "role": "Casting Associate and Children's Administration",
       "email": "claire@debbieobrien.net",
       "photo": "assets/img/team/claire-cassidy.jpg",
       "width": 296,

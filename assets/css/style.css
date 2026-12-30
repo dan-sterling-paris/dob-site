@@ -176,6 +176,7 @@ p:last-child { margin-bottom: 0; }
 
 /* ---------- Sections ---------- */
 .section { padding-block: var(--section); }
+.section-tight { padding-top: 0; }
 .section-alt { background: var(--ink-2); border-block: 1px solid var(--line); }
 .section-alt + .section-alt { border-top: 0; }
 .section-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 16px 24px; margin-bottom: var(--head-gap); }

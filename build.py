@@ -24,6 +24,8 @@ credits = json.loads((DATA / "credits.json").read_text(encoding="utf-8"))
 CREDIT_GROUPS = credits["groups"]
 
 SHOWS = shows_data["shows"]
+MAIN_SHOWS = [s for s in SHOWS if not s.get("assisted")]
+ASSISTED_SHOWS = [s for s in SHOWS if s.get("assisted")]
 CATEGORIES = shows_data["categories"]
 CRUISE_LINES = shows_data["cruise_lines"]
 BASE = site["url"].rstrip("/")
@@ -109,7 +111,7 @@ def org_node():
         "name": site["name"],
         "alternateName": site["short"],
         "description": "Casting for the West End, UK and international tours, opera, television and film, and children's casting and administration.",
-        "areaServed": {"@type": "City", "name": "London"},
+        "areaServed": [{"@type": "City", "name": "London"}, {"@type": "City", "name": "Paris"}],
         "url": BASE + "/",
         "logo": {"@type": "ImageObject", "url": absolute("assets/img/logo-512.png"), "width": 512, "height": 512},
         "image": absolute("assets/img/og-image.jpg"),
@@ -124,7 +126,7 @@ def org_node():
             "addressCountry": a["country"],
         },
         "employee": [{"@id": person_id(m)} for m in team],
-        "knowsAbout": ["West End casting", "Theatre casting", "Musical theatre casting", "Opera casting", "TV casting", "Film casting", "Children's casting", "Children's administration"],
+        "knowsAbout": ["West End casting", "Theatre casting", "Musical theatre casting", "Opera casting", "TV casting", "Film casting", "Children's casting", "Children's administration", "French-speaking casting", "Casting in Paris"],
         "sameAs": [site["social"]["facebook"], site["social"]["twitter"]],
     }
 
@@ -347,7 +349,7 @@ def write(name, content):
 
 def build_home():
     canonical = absolute("")
-    featured = [s for s in SHOWS if s["featured"]]
+    featured = [s for s in MAIN_SHOWS if s["featured"]]
     stage = [s for s in SHOWS if s["category"] != "cruise"]
     cruise = CRUISE_LINES
     lead = team[0]
@@ -490,6 +492,7 @@ def build_home():
           <li>Theatre casting</li>
           <li>TV &amp; film casting</li>
           <li>Children&rsquo;s casting &amp; administration</li>
+          <li>Paris &amp; French-speaking casting</li>
         </ul>
         <div class="btn-row">
           <a class="link-arrow" href="our-team.html#debbie-obrien">Debbie&rsquo;s biography <span aria-hidden="true">&rarr;</span></a>
@@ -519,7 +522,7 @@ def build_shows():
     canonical = absolute(path)
     trail = [("Home", BASE + "/"), ("Our Shows", canonical)]
     title = "Our Shows: Credits & Portfolio | Debbie O'Brien Casting"
-    desc = "Recent productions cast by Debbie O'Brien Casting, including The Choir of Man, High Society and Jesus Christ Superstar, plus her West End and touring credits."
+    desc = "Recent productions cast by Debbie O'Brien Casting, including The Choir of Man, The Bodyguard and Starlight Express, plus her West End and touring credits."
 
     item_list = {
         "@type": "ItemList",
@@ -564,15 +567,19 @@ def build_shows():
         ],
     }
 
-    counts = {k: sum(1 for s in SHOWS if s["category"] == k) for k in CATEGORIES}
-    buttons = [f'<button type="button" data-filter="all" aria-pressed="true">All<span class="count">{len(SHOWS)}</span></button>']
+    counts = {k: sum(1 for s in MAIN_SHOWS if s["category"] == k) for k in CATEGORIES}
+    buttons = [f'<button type="button" data-filter="all" aria-pressed="true">All<span class="count">{len(MAIN_SHOWS)}</span></button>']
     for key, label in CATEGORIES.items():
         buttons.append(
             f'<button type="button" data-filter="{key}" aria-pressed="false">{e(label)}<span class="count">{counts[key]}</span></button>'
         )
     tiles = "\n".join(
         f'<li id="{s["slug"]}" data-category="{s["category"]}">{work_tile(s, s["image"], heading="h2", eager=i < 4, lightbox=True)}</li>'
-        for i, s in enumerate(SHOWS)
+        for i, s in enumerate(MAIN_SHOWS)
+    )
+    assisted_tiles = "\n".join(
+        f'<li id="{s["slug"]}">{work_tile(s, s["image"], heading="h3", lightbox=True)}</li>'
+        for s in ASSISTED_SHOWS
     )
     def credit(c):
         meta = " &middot; ".join(t(x) for x in (c.get("venue"), c.get("note")) if x)
@@ -618,6 +625,20 @@ def build_shows():
       <p class="visually-hidden" data-filter-status aria-live="polite"></p>
       <ul class="grid" data-portfolio>
         {tiles}
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section-tight" id="assisted" aria-labelledby="assisted-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Alongside other teams</p>
+          <h2 id="assisted-title">Productions we have assisted on</h2>
+        </div>
+      </div>
+      <ul class="grid grid-assisted">
+        {assisted_tiles}
       </ul>
     </div>
   </section>
